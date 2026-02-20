@@ -1,0 +1,79 @@
+body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    overflow: visible;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-family: sans-serif;
+}
+
+#output {
+    overflow: auto;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    flex-direction: column;
+    height: 50%;
+}
+
+#base {
+    width: 100px;
+    aspect-ratio: 1;
+}
+
+.halo {
+    width: 100px;
+    aspect-ratio: 8;
+}
+
+.haloBtn {
+    width: 100px;
+    aspect-ratio: 8;
+}
+
+#halobtn {
+    width: 100px;
+    aspect-ratio: 8;
+    position: absolute;
+    background-color: transparent;
+    border: none;   
+}
+
+#halobtn:hover {
+    cursor: pointer;
+}
+
+#input {
+    position: relative;
+    overflow: auto;
+    width: 100%;
+    height: 35%;
+    margin: 50px;
+}
+
+#rightSide {
+    position: fixed;
+    right: 5%;
+    top: 30%;
+}
+
+@media (min-width: 768px) {
+    #input {
+        width: 55%;
+        height: 35%;
+        margin: 50px;
+        overflow: auto;
+        margin: 0 auto; /* Center on larger screens */
+    }
+    #rightSide {
+        position: fixed;
+        right: 15%;
+        top: 30%;
+    }
+}
+
+
+

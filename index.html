@@ -1,0 +1,30 @@
+<html>
+    <head>
+        <title> Hagi's Grave </title>
+        <link rel="stylesheet" type="text/css" href="style.css">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    </head>
+    <script src="scripts.js" defer></script>
+    <body>
+        <div id="rightSide">
+            <label>Click the halos!</label><br><br>
+            <label> Stats: </label><br>
+            <!-- <label id="hps"> 0 halo/s </label><br> -->
+            <label id="th"> Halos: 2 </label><br>
+            <br>
+            <button onclick="reset()"> Reset </button>
+        </div>
+        <div style="font-family: sans-serif;">
+            <h1 style="font-weight: normal;">Get Hagi more halos!</h1>
+        </div>
+        <div id="output">
+            <img src="images/halo.webp" class="haloBtn">
+            <img src="images/base.webp" id="base">
+        </div>
+        <br>
+        <br>
+        <div id="input">
+            <button onclick="summonHalo()" id="halobtn" style="left: 50%; transform: translateX(-50%);"> <img src="images/halo.webp" class="haloBtn"> </button>
+        </div>
+    </body>
+</html>
